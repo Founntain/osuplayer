@@ -18,15 +18,22 @@ This is the *official* **osu!player** repository and is mainly developed by [@Fo
 If you want to contribute, feel free to fork this repository, read the [contributing information](https://github.com/osu-player/osuplayer#-contributing-to-the-project) and head to the [official osu!player discord](https://discord.gg/RJQSc5B) (not mandatory, but helpful). There you can add all valuable ideas and discuss other stuff regarding development.
 
 > [!NOTE]
-> ***This repository contains no AI-Generated code. This project was written way before AI even was a thing.***
+> ***This repository contains no AI-Generated code. This project was written way before AI even was a thing. If you plan on forking this repository with the intend to use AI or to Vibe-Code make it at least obvious and most importantly. Don't. Lemme make it clear: DO NOT open any pull requests with AI Contributions! Thank you 💋***
+
+## 🌺 Features
+- Import and play your osu! songs from stable or lazer
+- Create and manage custom playlists
+- Export songs to an external folder 
+- Audio Equalizer
+- Discord Rich Presence
+- Made with love over the span of 10 years and without AI ❤️
 
 ## ☝️ Requirements
 
 #### osu!player requirements
 ✔️ A working computer  
 ✔️ .NET 8 or later installed  
-✔️ osu! installed with an **osu!.db file** or **osu!lazer client.realm** *(Beatmaps imported in osu!)*  
-✔️ An internet connection if you want to use your osu!player plus profile
+✔️ osu! installed with an **osu!.db file** or **osu!lazer client.realm** *(Beatmaps imported in osu!)*
 
 #### Download osu!player
 To download the osu!player head to our [release](https://github.com/Founntain/osuplayer/releases) section to download the latest release.  
@@ -68,19 +75,6 @@ A rule of thumb is: If you want a new feature, discuss it with us to see if it m
 ## ✨ Special thanks
 - ***SourRaindrop***: for creating a lot of custom images and assets like our logo
 - ***You, the user***: for using this project and helping us improving it and simply enjoying your osu! music
-
-## 🪛 Features that are missing to have the full osu!player plus feature set
-
-#### 🔧 Features with lower priority
-- [x] Audio-Equalizer 
-- [x] Miniplayer to save some space
-- [x] Export songs to directory    
-- [ ] Localization 
-- [ ] Hotkey support  
-- [ ] Synced play via osu!player API  
-
-#### 🎱 Stop asking for it
-❌ Steering wheel support
 
 ## 🎵 We are the creators of the osu!player (about us)
 
@@ -135,9 +129,6 @@ Thanks for reading and have fun with the player, cheers.
 ## 🖼️ Screenshots
 
 ![image](https://github.com/user-attachments/assets/4d5c7ba2-1b40-4c1e-aeab-867f5d72b0da)  
-![image](https://github.com/user-attachments/assets/e9894f29-8958-47f7-95ff-1af0261b1726)  
-![image](https://github.com/user-attachments/assets/43c30551-3b51-408f-a464-9521798a166d)
 
 ### Miniplayer  
 ![image](https://github.com/user-attachments/assets/edb674d3-edc7-4457-81c8-60b833115fcc)
-
