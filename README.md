@@ -26,6 +26,7 @@ If you want to contribute, feel free to fork this repository, read the [contribu
 - Export songs to an external folder 
 - Audio Equalizer
 - Discord Rich Presence
+- Simple Audio Visualizer
 - Made with love over the span of 10 years and without AI ❤️
 
 ## ☝️ Requirements
