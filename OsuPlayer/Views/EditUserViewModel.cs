@@ -141,19 +141,19 @@ public class EditUserViewModel : BaseViewModel
 
         try
         {
-            if (cancellationToken.IsCancellationRequested)
-                cancellationToken.ThrowIfCancellationRequested();
-
-            var api = Locator.Current.GetService<IOsuPlayerApiService>() as NorthFox;
-
-            if (api == default) return;
-
-            var stats = await api.Beatmap.GetBeatmapsPlayedByUser(CurrentUser.UniqueId);
-
-            if (cancellationToken.IsCancellationRequested)
-                cancellationToken.ThrowIfCancellationRequested();
-
-            Dispatcher.UIThread.Post(() => TopSongsOfCurrentUser = stats?.Beatmaps.ToObservableCollection());
+            // if (cancellationToken.IsCancellationRequested)
+            //     cancellationToken.ThrowIfCancellationRequested();
+            //
+            // var api = Locator.Current.GetService<IOsuPlayerApiService>() as NorthFox;
+            //
+            // if (api == default) return;
+            //
+            // var stats = await api.Beatmap.GetBeatmapsPlayedByUser(CurrentUser.UniqueId);
+            //
+            // if (cancellationToken.IsCancellationRequested)
+            //     cancellationToken.ThrowIfCancellationRequested();
+            //
+            // Dispatcher.UIThread.Post(() => TopSongsOfCurrentUser = stats?.Beatmaps.ToObservableCollection());
         }
         catch (OperationCanceledException)
         {

@@ -139,34 +139,37 @@ public class BeatmapsViewModel : BaseViewModel
 
     public async Task<BeatmapSearchResponse> SearchBeatmaps(int newPage = 1, int pageSize = 64)
     {
-        var api = Locator.Current.GetService<IOsuPlayerApiService>() as NorthFox;
+        return new ();
 
-        if (api == default) return new ();
-
-        SearchingBeatmaps = true;
-
-        var beatmaps = await api.Beatmap.GetBeatmapsPaged(new SearchBeatmapModel
-        {
-            Page = newPage,
-            PageSize = pageSize,
-            Artist = SearchArtist,
-            ArtistFilterCondition = SearchArtistFilterCondition,
-            Title = SearchTitle,
-            TitleFilterCondition = SearchTitleFilterCondition,
-            BeatmapSetId = SearchBeatmapSetId,
-            BeatmapSetIdFilterCondition = SearchBeatmapSetIdFilterCondition,
-            BeatmapId = SearchBeatmapId,
-            BeatmapIdFilterCondition = SearchBeatmapIdFilterCondition
-        });
-
-        SearchingBeatmaps = false;
-
-        if (beatmaps == null || beatmaps.Beatmaps.Count == 0) return beatmaps;
-
-        Beatmaps = beatmaps.Beatmaps.ToObservableCollection();
-        CurrentPage = beatmaps.CurrentPage;
-        TotalPages = beatmaps.TotalPages;
-
-        return beatmaps;
+        // OLD CODE KEPT FOR AR
+        // var api = Locator.Current.GetService<IOsuPlayerApiService>() as NorthFox;
+        //
+        // if (api == default) return new ();
+        //
+        // SearchingBeatmaps = true;
+        //
+        // var beatmaps = await api.Beatmap.GetBeatmapsPaged(new SearchBeatmapModel
+        // {
+        //     Page = newPage,
+        //     PageSize = pageSize,
+        //     Artist = SearchArtist,
+        //     ArtistFilterCondition = SearchArtistFilterCondition,
+        //     Title = SearchTitle,
+        //     TitleFilterCondition = SearchTitleFilterCondition,
+        //     BeatmapSetId = SearchBeatmapSetId,
+        //     BeatmapSetIdFilterCondition = SearchBeatmapSetIdFilterCondition,
+        //     BeatmapId = SearchBeatmapId,
+        //     BeatmapIdFilterCondition = SearchBeatmapIdFilterCondition
+        // });
+        //
+        // SearchingBeatmaps = false;
+        //
+        // if (beatmaps == null || beatmaps.Beatmaps.Count == 0) return beatmaps;
+        //
+        // Beatmaps = beatmaps.Beatmaps.ToObservableCollection();
+        // CurrentPage = beatmaps.CurrentPage;
+        // TotalPages = beatmaps.TotalPages;
+        //
+        // return beatmaps;
     }
 }

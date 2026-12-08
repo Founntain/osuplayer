@@ -11,7 +11,7 @@ namespace OsuPlayer.Network.API.NorthFox;
 /// NorthFox is the wrapper for the OsuPlayer.API and provides access to all public available API Endpoints!
 /// Yes I like foxes 🦊
 /// </summary>
-public class NorthFox : AbstractApiBase, IOsuPlayerApiService
+public class NorthFox2 : AbstractApiBase, IOsuPlayerApiService
 {
     protected internal override string ApiName => "NorthFox API 🦊";
 
@@ -27,7 +27,7 @@ public class NorthFox : AbstractApiBase, IOsuPlayerApiService
 
     #endregion
 
-    public NorthFox()
+    public NorthFox2()
     {
         Activity = new NorthFoxActivityEndpoint(this);
         ApiStatistics = new NorthFoxApiStatisticsEndpoint(this);

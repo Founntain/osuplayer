@@ -92,36 +92,36 @@ public partial class EditUserView : ReactiveUserControl<EditUserViewModel>
 
     private async void SaveChanges_OnClick(object? sender, RoutedEventArgs e)
     {
-        if (ViewModel?.CurrentUser == default || string.IsNullOrWhiteSpace(ViewModel?.CurrentUser.Name)) return;
-
-        if (Locator.Current.GetService<IOsuPlayerApiService>() is not NorthFox api) return;
-
-        var serverUser = await api.User.GetUserFromLoginToken();
-
-        if (serverUser == default)
-        {
-            await MessageBox.ShowDialogAsync(_mainWindow, "Couldn't fetch profile from server! Please try again later");
-
-            return;
-        }
-
-        var changedProfilePicture = ViewModel.IsNewProfilePictureSelected;
-
-        if (!await SaveUserInputValidation(serverUser)) return;
-
-        var editUserModel = new EditUserModel
-        {
-            User = ViewModel.CurrentUser,
-            NewUsername = ViewModel.NewUsername.IsNullOrWhiteSpaceWithFallback(null),
-            NewPassword = ViewModel.NewPassword.IsNullOrWhiteSpaceWithFallback(null)
-        };
-
-        var response = await api.User.EditUser(editUserModel);
-
-        if (response == default)
-            return;
-
-        await ChangeProfilePicture(editUserModel, api, changedProfilePicture, response, serverUser);
+        // if (ViewModel?.CurrentUser == default || string.IsNullOrWhiteSpace(ViewModel?.CurrentUser.Name)) return;
+        //
+        // if (Locator.Current.GetService<IOsuPlayerApiService>() is not NorthFox api) return;
+        //
+        // var serverUser = await api.User.GetUserFromLoginToken();
+        //
+        // if (serverUser == default)
+        // {
+        //     await MessageBox.ShowDialogAsync(_mainWindow, "Couldn't fetch profile from server! Please try again later");
+        //
+        //     return;
+        // }
+        //
+        // var changedProfilePicture = ViewModel.IsNewProfilePictureSelected;
+        //
+        // if (!await SaveUserInputValidation(serverUser)) return;
+        //
+        // var editUserModel = new EditUserModel
+        // {
+        //     User = ViewModel.CurrentUser,
+        //     NewUsername = ViewModel.NewUsername.IsNullOrWhiteSpaceWithFallback(null),
+        //     NewPassword = ViewModel.NewPassword.IsNullOrWhiteSpaceWithFallback(null)
+        // };
+        //
+        // var response = await api.User.EditUser(editUserModel);
+        //
+        // if (response == default)
+        //     return;
+        //
+        // await ChangeProfilePicture(editUserModel, api, changedProfilePicture, response, serverUser);
     }
 
     private async Task ChangeProfilePicture(EditUserModel editUserModel, IOsuPlayerApiService api, bool changedProfilePicture, UserModel response, UserModel serverUser)
@@ -186,28 +186,28 @@ public partial class EditUserView : ReactiveUserControl<EditUserViewModel>
 
     private async Task UpdateProfilePicture()
     {
-        if (ViewModel?.CurrentUser == default || ViewModel?.CurrentProfilePicture == default) return;
-
-        if (Locator.Current.GetService<IOsuPlayerApiService>() is not NorthFox api) return;
-
-        await using var stream = new MemoryStream();
-
-        ViewModel.CurrentProfilePicture.Save(stream);
-
-        var response = await api.User.SaveProfilePicture(stream.ToArray());
-
-        if (!response)
-        {
-            await MessageBox.ShowDialogAsync(_mainWindow, "Profile picture could not be saved!");
-
-            ViewModel.LoadProfilePicture();
-
-            return;
-        }
-
-        await MessageBox.ShowDialogAsync(_mainWindow, "Profile picture changed succesfully!");
-
-        ViewModel.IsNewProfilePictureSelected = false;
+        // if (ViewModel?.CurrentUser == default || ViewModel?.CurrentProfilePicture == default) return;
+        //
+        // if (Locator.Current.GetService<IOsuPlayerApiService>() is not NorthFox api) return;
+        //
+        // await using var stream = new MemoryStream();
+        //
+        // ViewModel.CurrentProfilePicture.Save(stream);
+        //
+        // var response = await api.User.SaveProfilePicture(stream.ToArray());
+        //
+        // if (!response)
+        // {
+        //     await MessageBox.ShowDialogAsync(_mainWindow, "Profile picture could not be saved!");
+        //
+        //     ViewModel.LoadProfilePicture();
+        //
+        //     return;
+        // }
+        //
+        // await MessageBox.ShowDialogAsync(_mainWindow, "Profile picture changed succesfully!");
+        //
+        // ViewModel.IsNewProfilePictureSelected = false;
     }
 
     private void ResetBannerPicture_OnClick(object? sender, RoutedEventArgs e)

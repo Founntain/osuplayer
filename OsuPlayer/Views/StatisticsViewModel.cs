@@ -124,35 +124,35 @@ public class StatisticsViewModel : BaseViewModel
 
     private async Task UpdateApiStatistics()
     {
-        if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
-
-        var statistics = await api.ApiStatistics.GetApiStatistics();
-
-        if (statistics == null) return;
-
-        Users = statistics.TotalUsers;
-        Translators = statistics.TotalTranslators;
-        SongsPlayed = statistics.TotalSongsPlayed;
-        XpEarned = statistics.TotalCommunityXp;
-        CommunityLevel = statistics.CommunityLevel;
-        XpLeft = statistics.CommunityXpLeft;
+        // if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
+        //
+        // var statistics = await api.ApiStatistics.GetApiStatistics();
+        //
+        // if (statistics == null) return;
+        //
+        // Users = statistics.TotalUsers;
+        // Translators = statistics.TotalTranslators;
+        // SongsPlayed = statistics.TotalSongsPlayed;
+        // XpEarned = statistics.TotalCommunityXp;
+        // CommunityLevel = statistics.CommunityLevel;
+        // XpLeft = statistics.CommunityXpLeft;
     }
 
     private async Task UpdateStorageAmount()
     {
-        if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
-
-        MbUsed = (float) await api.ApiStatistics.GetStorageAmount();
+        // if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
+        //
+        // MbUsed = (float) await api.ApiStatistics.GetStorageAmount();
     }
 
     private async Task UpdateBeatmapCount()
     {
-        if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
-
-        var apiStatistics = await api.ApiStatistics.GetApiStatistics();
-
-        if (apiStatistics == null) return;
-
-        BeatmapsTracked = apiStatistics.TotalBeatmaps;
+        // if (Locator.Current.GetRequiredService<IOsuPlayerApiService>() is not NorthFox api) return;
+        //
+        // var apiStatistics = await api.ApiStatistics.GetApiStatistics();
+        //
+        // if (apiStatistics == null) return;
+        //
+        // BeatmapsTracked = apiStatistics.TotalBeatmaps;
     }
 }
