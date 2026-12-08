@@ -100,14 +100,10 @@
                 <!--        -->
                 <!--    </ui:NavigationViewItem.MenuItems>-->
                 <!--</ui:NavigationViewItem>-->
-                <ui:NavigationViewItem Content="Users" Tag="UserNavigation" IconSource="People" />
-                <ui:NavigationViewItem Content="Party" Tag="PartyNavigation" IconSource="Star" />
-                <ui:NavigationViewItem Content="Beatmaps" Tag="BeatmapsNavigation" IconSource="Library" />
-                <ui:NavigationViewItem Content="Statistics" Tag="StatisticsNavigation" IconSource="Target" />
+                <!-- <ui:NavigationViewItem Content="Users" Tag="UserNavigation" IconSource="People" /> -->
+                <ui:NavigationViewItem Content="History" Tag="HistoryNavigation" IconSource="List" />
             </ui:NavigationView.MenuItems>
             <ui:NavigationView.FooterMenuItems>
-                <ui:NavigationViewItem Name="LoginNavItem" Content="Log in" Tag="LoginNavigation" IconSource="Permissions" IsVisible="{Binding IsUserNotLoggedIn}" />
-                <ui:NavigationViewItem Name="EditUserNavItem" Content="Edit User" Tag="EditUserNavigation" IconSource="Edit" IsVisible="{Binding IsUserLoggedIn}" />
                 <ui:NavigationViewItem Content="Open Miniplayer" Tag="MiniplayerNavigation" IconSource="FullScreenMinimize" />
                 <ui:NavigationViewItem Name="Settings" Content="Settings" Tag="SettingsNavigation" IconSource="Settings" />
             </ui:NavigationView.FooterMenuItems>
