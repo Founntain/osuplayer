@@ -272,11 +272,11 @@
                                      Description="Settings regarding anything that goes beyond the application itself"
                                      Name="NetworkSettingsExpander">
 
-                    <ui:SettingsExpanderItem Content="Log into osu!player"
-                                             Description="Log into your osu!player profile"
-                                             IsClickEnabled="True"
-                                             ActionIconSource="ChevronRight"
-                                             Click="LoginClick" />
+                    <!-- <ui:SettingsExpanderItem Content="Log into osu!player" -->
+                    <!--                          Description="Log into your osu!player profile" -->
+                    <!--                          IsClickEnabled="True" -->
+                    <!--                          ActionIconSource="ChevronRight" -->
+                    <!--                          Click="LoginClick" /> -->
 
                     <ui:SettingsExpanderItem Content="Last.FM Scrobbler"
                                              Description="Log into your Last.FM account with your API-Key and API-Secret to scrobble your play activity">

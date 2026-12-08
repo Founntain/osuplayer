@@ -164,9 +164,6 @@ public partial class FluentAppWindow : FluentReactiveWindow<FluentAppWindowViewM
 
             ViewModel.MainView = ViewModel.HomeView;
 
-            LoginNavItem.IsVisible = ViewModel!.HomeView.IsUserNotLoggedIn;
-            EditUserNavItem.IsVisible = ViewModel!.HomeView.IsUserLoggedIn;
-
             using var config = new Config();
 
             SetAudioVisualization(config.Container.DisplayAudioVisualizer);
@@ -209,9 +206,9 @@ public partial class FluentAppWindow : FluentReactiveWindow<FluentAppWindowViewM
                 ViewModel!.MainView = ViewModel.UserView;
                 break;
             }
-            case "PartyNavigation":
+            case "HistoryNavigation":
             {
-                ViewModel!.MainView = ViewModel.PartyView;
+                ViewModel!.MainView = ViewModel.PlayHistoryView;
                 break;
             }
             case "StatisticsNavigation":

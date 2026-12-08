@@ -39,8 +39,8 @@ internal partial class TopBarView : ReactiveControl<TopBarViewModel>
             case "UserNavigation":
                 _mainWindow.ViewModel!.MainView = _mainWindow.ViewModel.UserView;
                 break;
-            case "PartyNavigation":
-                _mainWindow.ViewModel!.MainView = _mainWindow.ViewModel.PartyView;
+            case "HistoryNavigation":
+                _mainWindow.ViewModel!.MainView = _mainWindow.ViewModel.PlayHistoryView;
                 break;
             case "StatisticsNavigation":
                 _mainWindow.ViewModel!.MainView = _mainWindow.ViewModel.StatisticsView;

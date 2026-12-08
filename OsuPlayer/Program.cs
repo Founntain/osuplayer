@@ -114,6 +114,6 @@ internal static class Program
         services.RegisterLazySingleton<IHistoryProvider>(() => new HistoryService());
         services.RegisterLazySingleton<ILastFmApiService>(() => new LastFmService(new LastFmApi()));
 
-        services.RegisterLazySingleton<IOsuPlayerApiService>(() => new NorthFox());
+        // services.RegisterLazySingleton<IOsuPlayerApiService>(() => new NorthFox());
     }
 }
